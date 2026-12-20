@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><title>VICHUU EDITS — Cinematic Video Editing Studio</title>
+<meta name="claude:search" content="VICHUU EDITS is a video editing service website. Visitors browse services (reels, YouTube, wedding, event, ads, photo, music video, logo animation), pricing and monthly plans, register, place and track orders, pay, and download finished videos. A separate admin dashboard manages customers, orders, prices and portfolio. Black and white cinematic design.">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;800&family=Playfair+Display:wght@600;800&display=swap">
+<style>
+:root{--bg:#fff;--fg:#0a0a0a;--mut:#6b6b6b;--card:#f5f5f5;--line:#e3e3e3;--inv:#0a0a0a;--invf:#fff;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#0a0a0a;--fg:#f4f4f4;--mut:#9a9a9a;--card:#161616;--line:#2a2a2a;--inv:#f4f4f4;--invf:#0a0a0a}}
+:root[data-theme="dark"]{--bg:#0a0a0a;--fg:#f4f4f4;--mut:#9a9a9a;--card:#161616;--line:#2a2a2a;--inv:#f4f4f4;--invf:#0a0a0a}
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--bg);color:var(--fg);font:400 16px/1.6 Inter,system-ui,sans-serif}
+h1,h2,h3,.logo{font-family:'Playfair Display',Georgia,serif;line-height:1.15}
+a{color:inherit}.wrap{max-width:1140px;margin:auto;padding:0 20px}
+nav{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:62px;gap:12px}
+.logo{font-weight:800;font-size:1.25rem;letter-spacing:.12em;text-decoration:none}
+.links{display:flex;gap:18px;align-items:center;font-size:.9rem;flex-wrap:wrap}.links a{text-decoration:none;color:var(--mut)}.links a:hover{color:var(--fg)}
+.btn{display:inline-block;border:1px solid var(--inv);background:var(--inv);color:var(--invf);padding:10px 20px;border-radius:99px;font:600 .9rem Inter,sans-serif;cursor:pointer;text-decoration:none;transition:.25s}
+.btn:hover{transform:translateY(-2px);opacity:.88}.btn.o{background:transparent;color:var(--fg)}.btn.s{padding:6px 13px;font-size:.78rem}.btn.r{border-color:#b00020;background:#b00020;color:#fff}
+.hero{background:#000;color:#fff;position:relative;overflow:hidden;padding:110px 0 90px;text-align:center}
+.hero h1{font-size:clamp(2.4rem,7vw,5rem);font-weight:800;letter-spacing:.04em;animation:up 1s both}
+.hero p{max-width:560px;margin:18px auto 30px;color:#bbb;animation:up 1s .2s both}.hero .btn{background:#fff;color:#000;border-color:#fff}.hero .btn.o{background:transparent;color:#fff}
+.strip{position:absolute;left:0;right:0;height:46px;display:flex;gap:10px;opacity:.12;animation:slide 30s linear infinite;width:200%}
+.strip i{flex:1;border:2px solid #fff;border-radius:6px}.strip.a{top:20px}.strip.b{bottom:20px;animation-direction:reverse}
+@keyframes slide{to{transform:translateX(-50%)}}@keyframes up{from{opacity:0;transform:translateY(24px)}}
+section{padding:72px 0}.t{text-align:center;margin-bottom:40px}.t h2{font-size:clamp(1.8rem,4vw,2.6rem)}.t p{color:var(--mut)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:24px;transition:.3s}.card:hover{transform:translateY(-4px);border-color:var(--fg)}
+.card .n{font:800 .8rem Inter;color:var(--mut);letter-spacing:.2em}.card h3{font-size:1.2rem;margin:8px 0}
+.price{font:800 2.2rem 'Playfair Display',serif}.card ul{list-style:none;padding:0;margin:14px 0;color:var(--mut);font-size:.92rem}.card li:before{content:"✓ ";color:var(--fg)}
+.hot{background:var(--inv);color:var(--invf)}.hot li,.hot .n{color:inherit;opacity:.8}.hot li:before{color:inherit}
+.rv{opacity:0;transform:translateY(26px);transition:.7s}.rv.in{opacity:1;transform:none}
+.port{aspect-ratio:16/10;border-radius:14px;overflow:hidden;background:#111;position:relative}.port img,.port video{width:100%;height:100%;object-fit:cover}.port b{position:absolute;left:12px;bottom:10px;color:#fff;text-shadow:0 1px 6px #000}
+input,select,textarea{width:100%;padding:11px 13px;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--fg);font:inherit;margin:5px 0 12px}
+label{font-size:.82rem;color:var(--mut)}.box{max-width:460px;margin:50px auto}.msg{padding:10px 14px;border-radius:10px;background:var(--card);border:1px solid var(--line);margin-bottom:14px;font-size:.9rem}
+.steps{display:flex;gap:4px;margin:12px 0}.steps i{flex:1;height:5px;border-radius:9px;background:var(--line)}.steps i.d{background:var(--fg)}
+.tag{display:inline-block;font-size:.72rem;padding:2px 10px;border-radius:99px;border:1px solid var(--fg);font-weight:600}
+.tw{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.85rem;min-width:620px}th,td{padding:10px 8px;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}td input,td select{margin:0;padding:6px 8px;min-width:80px}
+.tabs{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:20px}.tabs .btn{opacity:.6}.tabs .btn.on{opacity:1}
+.stat{font:800 2rem 'Playfair Display',serif}.row{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+footer{background:#000;color:#999;text-align:center;padding:36px 20px;font-size:.85rem}
+.wa{position:fixed;right:18px;bottom:calc(18px + env(safe-area-inset-bottom,0px));background:#25d366;color:#fff;width:54px;height:54px;border-radius:50%;display:grid;place-items:center;font-size:26px;text-decoration:none;box-shadow:0 6px 20px #0005;z-index:30}
+@media(max-width:640px){.links{gap:10px;font-size:.8rem}.hide{display:none}section{padding:50px 0}}
+</style></head><body>
+<nav><div class="wrap"><a class="logo" href="#home">VICHUU EDITS</a><div class="links" id="nav"></div></div></nav>
+<main id="app"></main>
+<a class="wa" id="wa" target="_blank" rel="noopener" title="Book on WhatsApp">✆</a>
+<footer>© 2026 VICHUU EDITS · Cinematic Video Editing Studio</footer>
+<script>
+// ===== CONFIG: change these before going live =====
+const ADMIN_EMAIL='admin@vichuuedits.com';          // the ONLY admin login
+const ADMIN_HASH='e5bf4ea9d3ca8e7b01358689ef7fa132071ecb0adc8fddf8d4b268c868354707'; // SHA-256 of default password "ChangeMe@123"
+const WA='91XXXXXXXXXX';                              // your WhatsApp number with country code
+// ==================================================
+const STAT=['New Order','Order Accepted','Payment Pending','Payment Completed','Editing in Progress','Preview Ready','Revision Requested','Completed','Delivered'];
+const DEF={users:[],orders:[],portfolio:[],
+services:['Instagram Reels Editing','YouTube Video Editing','Wedding Video Editing','Event Video Editing','Business Advertisement Editing','Photo Editing','Music Video Editing','Logo Animation'],
+plans:[{n:'Basic',p:199,f:['1 Reel','Basic transitions','Music sync','1 revision']},{n:'Standard',p:499,f:['2 Reels','Cinematic effects','Colour grading','Text animation','2 revisions']},{n:'Premium',p:999,f:['5 Reels','Advanced transitions','Professional colour grading','Sound effects','3 revisions']}],
+subs:[{n:'Starter',p:1999,f:['8 videos per month']},{n:'Creator',p:3999,f:['15 videos per month']},{n:'Business',p:7999,f:['30 videos per month']}]};
+let S,SES=null,mem={};
+const st={get(k){try{return localStorage.getItem(k)}catch(e){return mem[k]||null}},set(k,v){try{localStorage.setItem(k,v)}catch(e){mem[k]=v}}};
+try{S=JSON.parse(st.get('vichuu'))}catch(e){}S=S||JSON.parse(JSON.stringify(DEF));
+try{SES=JSON.parse(st.get('vichuu_s'))}catch(e){}
+const save=()=>st.set('vichuu',JSON.stringify(S)),setS=v=>{SES=v;st.set('vichuu_s',JSON.stringify(v))};
+const $=s=>document.querySelector(s),esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const inr=n=>'₹'+Number(n).toLocaleString('en-IN');
+const sha=async s=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(s)))].map(b=>b.toString(16).padStart(2,'0')).join('');
+const isAdmin=()=>SES&&SES.admin===true&&SES.e===ADMIN_EMAIL, me=()=>SES&&!SES.admin&&S.users.find(u=>u.id===SES.id);
+const uid=()=>Math.random().toString(36).slice(2,9);
+let tab='orders',note='';
+$('#wa').href='https://wa.me/'+WA+'?text='+encodeURIComponent('Hi VICHUU EDITS, I want to book a video editing service.');
+
+function nav(){const l=['<a href="#services">Services</a>','<a href="#pricing">Pricing</a>','<a href="#work" class="hide">Work</a>'];
+ if(isAdmin())l.push('<a href="#admin">Admin</a>','<a href="#" data-a="out">Logout</a>');
+ else if(me())l.push('<a href="#account">My Orders</a>','<a href="#" data-a="out">Logout</a>');
+ else l.push('<a href="#login">Login</a>','<a class="btn s" href="#register">Join</a>');$('#nav').innerHTML=l.join('')}
+function plansHTML(arr,hotIdx){return arr.map((p,i)=>`<div class="card rv ${i===hotIdx?'hot':''}"><div class="n">${esc(p.n).toUpperCase()}</div><div class="price">${inr(p.p)}</div><ul>${p.f.map(x=>`<li>${esc(x)}</li>`).join('')}</ul><a class="btn s ${i===hotIdx?'o':''}" style="${i===hotIdx?'color:#0a0a0a;background:#fff':''}" href="#account" data-pick="${esc(p.n)}">Choose</a></div>`).join('')}
+function home(){const rv=S.orders.filter(o=>o.review);
+return `<div class="hero"><div class="strip a">${'<i></i>'.repeat(40)}</div><div class="strip b">${'<i></i>'.repeat(40)}</div><div class="wrap"><p style="letter-spacing:.4em;font-size:.8rem;margin:0 0 14px;animation:up 1s both">PREMIUM VIDEO EDITING STUDIO</p><h1>VICHUU EDITS</h1><p>Cinematic edits for reels, weddings, brands and music. Upload your raw footage — we deliver scroll-stopping stories.</p><a class="btn" href="#register">Start Your Order</a> <a class="btn o" href="#pricing">View Pricing</a></div></div>
+<section id="services"><div class="wrap"><div class="t rv"><h2>Our Services</h2><p>Everything your footage needs, under one roof.</p></div><div class="grid">${S.services.map((s,i)=>`<div class="card rv"><div class="n">${String(i+1).padStart(2,'0')}</div><h3>${esc(s)}</h3><p style="color:var(--mut);font-size:.9rem">Professional, fast and revision-friendly.</p></div>`).join('')}</div></div></section>
+<section id="pricing" style="background:var(--card)"><div class="wrap"><div class="t rv"><h2>Pricing Plans</h2><p>Per-project packages</p></div><div class="grid">${plansHTML(S.plans,1)}</div><div class="t rv" style="margin:60px 0 30px"><h2>Monthly Subscriptions</h2><p>Best value for creators and businesses</p></div><div class="grid">${plansHTML(S.subs,1)}</div></div></section>
+<section id="work"><div class="wrap"><div class="t rv"><h2>Portfolio</h2></div><div class="grid">${S.portfolio.length?S.portfolio.map(p=>`<div class="port rv">${p.type==='video'?`<video src="${esc(p.url)}" controls preload="metadata"></video>`:`<img src="${esc(p.url)}" alt="${esc(p.title)}">`}<b>${esc(p.title)}</b></div>`).join(''):'<p class="rv" style="color:var(--mut);text-align:center;grid-column:1/-1">Portfolio coming soon.</p>'}</div></div></section>
+${rv.length?`<section style="background:var(--card)"><div class="wrap"><div class="t rv"><h2>Client Reviews</h2></div><div class="grid">${rv.map(o=>`<div class="card rv"><div>${'★'.repeat(o.review.r)}${'☆'.repeat(5-o.review.r)}</div><p>${esc(o.review.t)}</p><small style="color:var(--mut)">— ${esc(o.uname)}</small></div>`).join('')}</div></div></section>`:''}
+<section><div class="wrap t rv"><h2>Ready to create?</h2><p style="margin-bottom:20px">Book on the site or message us on WhatsApp.</p><a class="btn" target="_blank" rel="noopener" href="https://wa.me/${WA}">WhatsApp Booking</a></div></section>`}
+function authForm(reg){return `<div class="box"><h2 style="margin-bottom:18px">${reg?'Create account':'Welcome back'}</h2>${note?`<div class="msg">${esc(note)}</div>`:''}<div id="f">${reg?'<label>Full name</label><input id="n"><label>Phone</label><input id="ph" type="tel">':''}<label>Email</label><input id="e" type="email"><label>Password</label><input id="p" type="password"><button class="btn" style="width:100%" data-a="${reg?'reg':'login'}">${reg?'Register':'Login'}</button></div><p style="margin-top:14px;font-size:.88rem;color:var(--mut)">${reg?'Have an account? <a href="#login">Login</a>':'New here? <a href="#register">Register</a>'}</p></div>`}
+function prog(s){const i=STAT.indexOf(s);return `<div class="steps">${STAT.map((_,k)=>`<i class="${k<=i?'d':''}"></i>`).join('')}</div>`}
+function account(){const u=me();if(!u)return authForm(false);
+if(u.status!=='approved')return `<div class="box"><div class="msg">Your account is <b>${esc(u.status)}</b>. ${u.status==='pending'?'You can place orders once the admin approves it.':'Please contact us on WhatsApp.'}</div></div>`;
+const os=S.orders.filter(o=>o.uid===u.id).reverse(),all=[...S.plans,...S.subs];
+return `<section><div class="wrap"><h2>Hello, ${esc(u.name)}</h2>${note?`<div class="msg" style="margin-top:12px">${esc(note)}</div>`:''}
+<div class="card" style="margin:20px 0"><h3>New editing order</h3><label>Service</label><select id="sv">${S.services.map(s=>`<option>${esc(s)}</option>`).join('')}</select><label>Plan</label><select id="pl">${all.map(p=>`<option ${p.n===SES.pick?'selected':''} value="${esc(p.n)}">${esc(p.n)} — ${inr(p.p)}</option>`).join('')}</select><label>Upload original videos / images (file names are recorded; share large files via link below)</label><input id="fl" type="file" multiple accept="video/*,image/*"><label>Cloud link to raw footage (Google Drive etc.)</label><input id="lk" placeholder="https://"><label>Editing requirements</label><textarea id="rq" rows="4" placeholder="Style, music, duration, reference reels…"></textarea><button class="btn" data-a="order">Place Order</button> <a class="btn o" target="_blank" rel="noopener" href="https://wa.me/${WA}">Book via WhatsApp</a></div>
+<h3 style="margin-bottom:12px">My orders</h3>${os.length?os.map(o=>`<div class="card" style="margin-bottom:14px"><b>#${o.id.toUpperCase()} · ${esc(o.service)}</b> <span class="tag">${o.acc==='rejected'?'Rejected':o.status}</span><div style="color:var(--mut);font-size:.88rem">${esc(o.plan)} · ${inr(o.price)}</div>${prog(o.status)}${o.files.length?`<small>Files: ${o.files.map(esc).join(', ')}</small><br>`:''}<small>${esc(o.req)}</small><div class="row">
+${o.acc==='accepted'&&o.status==='Payment Pending'?`<button class="btn s" data-a="pay" data-id="${o.id}">Pay ${inr(o.price)} online</button>`:''}
+${o.status==='Preview Ready'?`<button class="btn s" data-a="rev" data-id="${o.id}">Request revision</button><button class="btn s o" data-a="appr" data-id="${o.id}">Approve</button>`:''}
+${o.delivery&&(o.status==='Completed'||o.status==='Delivered')?`<a class="btn s" target="_blank" rel="noopener" href="${/^https?:/.test(o.delivery)?esc(o.delivery):'#'}" download>Download video</a>`:''}</div>
+${(o.status==='Completed'||o.status==='Delivered')&&!o.review?`<div style="margin-top:12px"><select id="r${o.id}" style="width:auto">${[5,4,3,2,1].map(n=>`<option value="${n}">${'★'.repeat(n)}</option>`).join('')}</select><input id="t${o.id}" placeholder="Your feedback"><button class="btn s" data-a="rate" data-id="${o.id}">Submit review</button></div>`:''}</div>`).join(''):'<p style="color:var(--mut)">No orders yet.</p>'}</div></section>`}
+function admin(){if(!isAdmin())return '<div class="box"><div class="msg">Admin access only.</div></div>';
+const paid=S.orders.filter(o=>['Payment Completed','Editing in Progress','Preview Ready','Revision Requested','Completed','Delivered'].includes(o.status)).reduce((a,o)=>a+Number(o.price),0);
+const T=(k,l)=>`<button class="btn s ${tab===k?'on':'o'}" data-a="tab" data-k="${k}">${l}</button>`;let b='';
+if(tab==='orders')b=`<div class="tw"><table><tr><th>Order</th><th>Customer</th><th>Details</th><th>Price ₹</th><th>Status</th><th>Delivery link</th><th></th></tr>${[...S.orders].reverse().map(o=>`<tr><td>#${o.id.toUpperCase()}<br>${esc(o.service)}</td><td>${esc(o.uname)}</td><td>${esc(o.plan)}<br><small>${esc(o.req)}${o.link?`<br><a href="${/^https?:/.test(o.link)?esc(o.link):'#'}" target="_blank" rel="noopener">raw link</a>`:''}${o.files.length?'<br>'+o.files.map(esc).join(', '):''}</small></td><td><input type="number" value="${o.price}" data-f="price" data-id="${o.id}"></td><td><select data-f="status" data-id="${o.id}">${STAT.map(s=>`<option ${s===o.status?'selected':''}>${s}</option>`).join('')}</select><br><small>${o.acc}</small></td><td><input value="${esc(o.delivery||'')}" placeholder="https://…" data-f="delivery" data-id="${o.id}"></td><td><button class="btn s" data-a="acc" data-id="${o.id}">Accept</button> <button class="btn s r" data-a="rej" data-id="${o.id}">Reject</button></td></tr>`).join('')||'<tr><td colspan=7>No orders.</td></tr>'}</table></div>`;
+if(tab==='customers')b=`<div class="tw"><table><tr><th>Name</th><th>Email</th><th>Phone</th><th>Status</th><th></th></tr>${S.users.map(u=>`<tr><td>${esc(u.name)}</td><td>${esc(u.email)}</td><td>${esc(u.phone)}</td><td>${u.status}</td><td><button class="btn s" data-a="uok" data-id="${u.id}">Approve</button> <button class="btn s r" data-a="uno" data-id="${u.id}">Reject</button> <button class="btn s o" data-a="udel" data-id="${u.id}">Delete</button></td></tr>`).join('')||'<tr><td colspan=5>No customers.</td></tr>'}</table></div>`;
+if(tab==='catalog')b=`<h3>Services</h3>${S.services.map((s,i)=>`<div class="row"><input value="${esc(s)}" data-f="svc" data-i="${i}"><button class="btn s r" data-a="svdel" data-i="${i}">✕</button></div>`).join('')}<div class="row"><input id="nsv" placeholder="New service"><button class="btn s" data-a="svadd">Add</button></div><h3 style="margin-top:24px">Plan prices (₹)</h3>${[['plans',S.plans],['subs',S.subs]].map(([g,a])=>a.map((p,i)=>`<div class="row"><b style="min-width:90px">${esc(p.n)}</b><input type="number" value="${p.p}" data-f="pp" data-g="${g}" data-i="${i}" style="max-width:140px"></div>`).join('')).join('')}`;
+if(tab==='portfolio')b=`<div class="card"><label>Title</label><input id="pt"><label>Type</label><select id="py"><option value="image">Image</option><option value="video">Video</option></select><label>Public file URL (https://)</label><input id="pu"><button class="btn s" data-a="padd">Add</button></div><div class="grid" style="margin-top:16px">${S.portfolio.map((p,i)=>`<div class="card">${esc(p.title)} <small>(${p.type})</small><br><button class="btn s r" data-a="pdel" data-i="${i}">Remove</button></div>`).join('')}</div>`;
+return `<section><div class="wrap"><h2>Admin Dashboard</h2><div class="grid" style="margin:20px 0"><div class="card"><div class="stat">${S.orders.length}</div>Total orders</div><div class="card"><div class="stat">${inr(paid)}</div>Earnings (paid)</div><div class="card"><div class="stat">${S.users.filter(u=>u.status==='pending').length}</div>Accounts awaiting approval</div><div class="card"><div class="stat">${S.users.length}</div>Customers</div></div><div class="tabs">${T('orders','Orders & Payments')}${T('customers','Customers')}${T('catalog','Services & Pricing')}${T('portfolio','Portfolio')}</div>${b}</div></section>`}
+function view(){const h=(location.hash||'#home').slice(1),A=$('#app');nav();
+ if(['services','pricing','work'].includes(h)){if(!A.dataset.home){A.innerHTML=home();A.dataset.home=1}$('#'+h)?.scrollIntoView();}
+ else{delete A.dataset.home;A.innerHTML=h==='login'?authForm(false):h==='register'?authForm(true):h==='account'?account():h==='admin'?admin():(window.scrollTo(0,0),home());if(!['login','register','account','admin'].includes(h))A.dataset.home=1;}
+ const io=new IntersectionObserver(es=>es.forEach(e=>e.isIntersecting&&e.target.classList.add('in')),{threshold:.1});document.querySelectorAll('.rv').forEach(e=>io.observe(e))}
+addEventListener('hashchange',()=>{note='';view()});
+document.addEventListener('change',e=>{const t=e.target,f=t.dataset.f;if(!f||!isAdmin())return;const o=S.orders.find(x=>x.id===t.dataset.id);
+ if(f==='price')o.price=Number(t.value);if(f==='status')o.status=t.value;if(f==='delivery')o.delivery=t.value.trim();
+ if(f==='svc')S.services[t.dataset.i]=t.value;if(f==='pp')S[t.dataset.g][t.dataset.i].p=Number(t.value);save()});
+document.addEventListener('click',async e=>{const b=e.target.closest('[data-a],[data-pick]');if(!b)return;
+ if(b.dataset.pick&&SES)setS({...SES,pick:b.dataset.pick});const a=b.dataset.a,id=b.dataset.id,i=b.dataset.i;if(!a)return;e.preventDefault();
+ const v=s=>($(s)?.value||'').trim(),o=S.orders.find(x=>x.id===id);
+ if(a==='out'){setS(null);location.hash='home';view();return}
+ if(a==='reg'){const em=v('#e').toLowerCase(),pw=v('#p'),n=v('#n');if(!n||!em.includes('@')||pw.length<6){note='Enter name, valid email and a password of 6+ characters.';view();return}
+  if(em===ADMIN_EMAIL.toLowerCase()||S.users.some(u=>u.email===em)){note='This email cannot be registered.';view();return}
+  S.users.push({id:uid(),name:n,email:em,phone:v('#ph'),h:await sha(pw),status:'pending'});save();note='Registered! Wait for admin approval, then login.';location.hash='login';view();return}
+ if(a==='login'){const em=v('#e').toLowerCase(),h=await sha(v('#p'));
+  if(em===ADMIN_EMAIL.toLowerCase()){if(h===ADMIN_HASH){setS({admin:true,e:ADMIN_EMAIL});location.hash='admin';view()}else{note='Invalid credentials.';view()}return}
+  const u=S.users.find(x=>x.email===em&&x.h===h);if(!u){note='Invalid credentials.';view();return}setS({id:u.id});note='';location.hash='account';view();return}
+ if(a==='order'&&me()?.status==='approved'){const p=[...S.plans,...S.subs].find(x=>x.n===v('#pl'));
+  S.orders.push({id:uid(),uid:me().id,uname:me().name,service:v('#sv'),plan:p.n,price:p.p,req:v('#rq'),link:v('#lk'),files:[...$('#fl').files].map(f=>f.name),status:'New Order',acc:'pending',created:Date.now()});save();note='Order placed! We will review and price it shortly.';view();return}
+ if(a==='pay'&&o){o.status='Payment Completed';o.paid=true;save();note='Payment recorded. (Connect a payment gateway such as Razorpay for live collection.)';view();return}
+ if(a==='rev'&&o){o.status='Revision Requested';save();view();return}
+ if(a==='appr'&&o){o.status='Completed';save();view();return}
+ if(a==='rate'&&o){o.review={r:+$('#r'+id).value,t:v('#t'+id)};save();view();return}
+ if(!isAdmin())return;
+ if(a==='tab'){tab=b.dataset.k}
+ if(a==='acc'){o.acc='accepted';if(o.status==='New Order')o.status='Order Accepted'}
+ if(a==='rej'){o.acc='rejected'}
+ if(a==='uok')S.users.find(u=>u.id===id).status='approved';
+ if(a==='uno')S.users.find(u=>u.id===id).status='rejected';
+ if(a==='udel')S.users=S.users.filter(u=>u.id!==id);
+ if(a==='svadd'&&v('#nsv'))S.services.push(v('#nsv'));
+ if(a==='svdel')S.services.splice(i,1);
+ if(a==='padd'&&/^https:/.test(v('#pu')))S.portfolio.push({title:v('#pt')||'Untitled',type:v('#py'),url:v('#pu')});
+ if(a==='pdel')S.portfolio.splice(i,1);
+ save();view()});
+view();
+</script></body></html>
